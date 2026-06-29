@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VistaLens - Real Estate Media</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', system-ui, sans-serif; background: #0a0a0a; color: #fff; line-height: 1.6; }
+        
+        header {
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)), url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9') center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+        
+        .nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10,10,10,0.95);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            z-index: 100;
+        }
+        
+        .logo { font-size: 1.5rem; font-weight: 700; color: #fbbf24; }
+        
+        .hero-content {
+            max-width: 800px;
+            padding: 2rem;
+        }
+        
+        h1 { font-size: 3.5rem; margin-bottom: 1rem; }
+        .tagline { font-size: 1.3rem; color: #d1d5db; margin-bottom: 2rem; }
+        
+        .btn {
+            display: inline-block;
+            background: #fbbf24;
+            color: #111;
+            padding: 14px 32px;
+            border-radius: 9999px;
+            font-weight: 600;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        
+        .section { padding: 5rem 5%; }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        .card {
+            background: #1f2937;
+            border-radius: 16px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        .card:hover { transform: scale(1.03); }
+        .card img, .card video {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+        }
+        .card-content { padding: 1.5rem; }
+        
+        footer {
+            text-align: center;
+            padding: 3rem;
+            background: #111;
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <div class="logo">VISTA<span style="color:#fff;">LENS</span></div>
+        <div>Real Estate Photography & Videography</div>
+    </nav>
+
+    <header>
+        <div class="hero-content">
+            <h1>Capturing Homes.<br>Elevating Sales.</h1>
+            <p class="tagline">Professional photography, cinematic drone footage, walkthroughs & realtor interviews.</p>
+            <a href="#work" class="btn">View Our Work</a>
+            <a href="#contact" class="btn" style="background:transparent; border:2px solid #fbbf24; color:#fbbf24;">Contact Us</a>
+        </div>
+    </header>
+
+    <section id="work" class="section">
+        <h2 style="text-align:center; font-size:2.5rem; margin-bottom:3rem;">Featured Work</h2>
+        <div class="gallery">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9" alt="Luxury Villa">
+                <div class="card-content">
+                    <h3>Luxury Villa Photography</h3>
+                    <p>High-end interior & exterior shots</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <img src="https://picsum.photos/id/1015/800/600" alt="Drone">
+                <div class="card-content">
+                    <h3>Drone Aerial Footage</h3>
+                    <p>Cinematic property tours</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <video autoplay loop muted playsinline>
+                    <source src="https://assets.mixkit.co/videos/preview/12345/12345-small.mp4" type="video/mp4">
+                </video>
+                <div class="card-content">
+                    <h3>Property Walkthrough</h3>
+                    <p>Immersive video tour</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p style="font-size:1.2rem; margin-bottom:1rem;">Ready to showcase your next listing?</p>
+        <p>Email: demo@vistalens.com</p>
+        <p style="margin-top:2rem; opacity:0.6;">Demo Portfolio • Built for mobile • Hosted on GitHub Pages</p>
+    </footer>
+</body>
+</html>
